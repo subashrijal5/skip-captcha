@@ -1,0 +1,90 @@
+{
+  "scraped_at": "2025-12-24T00:56:53.368165",
+  "headers": [
+    "Case #\nReceived Date",
+    "eFiling Status\nCase Status",
+    "Caption",
+    "Court\nCase Type"
+  ],
+  "total_rows": 13,
+  "data": [
+    {
+      "Case #\nReceived Date": "Not Assigned\n12/23/2025",
+      "eFiling Status\nCase Status": "Waiting for Index Number\nPre-RJI",
+      "Caption": "State of New York v. Thomas Anthony Girardi",
+      "Court\nCase Type": "Albany County Supreme Court\nCommercial - Contract"
+    },
+    {
+      "Case #\nReceived Date": "913543-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "The Doane Stuart School v. Nafeesha Wray",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Non-Card) Transaction"
+    },
+    {
+      "Case #\nReceived Date": "913544-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CAPITAL ONE, N.A. v. ALEXIS MEISTER",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913545-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CAPITAL ONE, N.A.SUCCESSOR BY MERGER TO DISCOVER BANK v. JERMAL A GREENWOOD JR",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913546-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CITIBANK, N.A. v. ROBERT H RYAN",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913547-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "STATE OF NEW YORK v. MATILDE PENA",
+      "Court\nCase Type": "Albany County Supreme Court\nCommercial - Contract"
+    },
+    {
+      "Case #\nReceived Date": "913548-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "Midland Credit Management, Inc v. ALICIA MULLER",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Debt Buyer Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913549-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "Midland Credit Management, Inc v. JENNIFER MORRELL",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Debt Buyer Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913550-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "Midland Credit Management, Inc v. IMANI JONAS",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Debt Buyer Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913551-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "Midland Credit Management, Inc v. BRIAN KEEVERN",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Debt Buyer Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913552-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CAPITAL ONE, N.A. v. JANICE L JOHNSTON",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913553-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CAPITAL ONE, N.A. v. JOHN J COCHRAN",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    },
+    {
+      "Case #\nReceived Date": "913554-25\n12/23/2025",
+      "eFiling Status\nCase Status": "Partial Participation Recorded\nPre-RJI",
+      "Caption": "CAPITAL ONE, N.A. v. MICHAELLE CHERY",
+      "Court\nCase Type": "Albany County Supreme Court\nOther Matters - Consumer Credit (Card) Original Creditor Plaintiff"
+    }
+  ]
+}
